@@ -39,8 +39,8 @@ jobs:
         
          
         git clone --depth=1 https://github.com/immortalwrt/luci.git -b master
-        mv ./packages/net/zerotier ./zerotier
-        rm -rf ./packages
+        mv ./net/zerotier ./zerotier
+        rm -rf ./net
         
         
         
